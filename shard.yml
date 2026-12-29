@@ -1,0 +1,10 @@
+name: ara5998
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Field Atlas — trilingual catalog of the 98 ARA 59xx Field, Agriculture & Rural Life agents with search and theme/role filters (ARA 5998, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5998:
+    main: src/main.cr
